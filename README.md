@@ -4,7 +4,7 @@
 
 
 
-# анти-ии · ДипСик / Anti-AI · DeepSeek
+# Анти-ии · ДипСик / Anti-AI · DeepSeek
 
 **Офлайн-тренажёр из 25 уроков: как безопасно и осознанно пользоваться ИИ.**
 **Offline 25-lesson trainer: how to use AI safely and consciously.**
